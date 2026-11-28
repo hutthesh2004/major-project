@@ -1,0 +1,41 @@
+
+# Vercel v0 internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Node.js
+node_modules/
+.next/
+out/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Database files
+ksheeralink-demo.db
+
+# Build and cache files
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+backend/data/MemberCollectionRegisterKmf.pdf
+
